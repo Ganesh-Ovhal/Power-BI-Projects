@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fine Dine Restaurant POS Software | Petpooja</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <span class="logo-pet">pet</span><span class="logo-pooja">pooja</span>
+      </div>
+      <nav class="nav-links" id="navLinks">
+        <a href="#">Products</a>
+        <a href="#">Features</a>
+        <a href="#">Pricing</a>
+        <a href="#">Integrations</a>
+        <a href="#">Resources</a>
+        <a href="#">Blog</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#" class="btn-demo">Get Free Demo</a>
+        <div class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">🍽️ Fine Dine POS Solution</div>
+      <h1 class="hero-title">
+        The Ultimate POS for<br />
+        <span class="gradient-text">Fine Dine Restaurants</span>
+      </h1>
+      <p class="hero-subtitle">
+        Streamline every table, order, and bill with India's most trusted restaurant POS.
+        Manage your fine dining experience like never before — faster billing, smarter
+        inventory, and seamless table management, all from one screen.
+      </p>
+      <div class="hero-cta">
+        <a href="#" class="btn-primary">Get Free Demo</a>
+        <a href="#" class="btn-secondary">
+          <i class="fas fa-play-circle"></i> Watch Video
+        </a>
+      </div>
+      <div class="hero-trust">
+        <div class="trust-item"><span class="trust-num">1,00,000+</span><span class="trust-label">Outlets</span></div>
+        <div class="trust-divider"></div>
+        <div class="trust-item"><span class="trust-num">200+</span><span class="trust-label">Integrations</span></div>
+        <div class="trust-divider"></div>
+        <div class="trust-item"><span class="trust-num">24/7</span><span class="trust-label">Support</span></div>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="mockup-wrapper">
+        <div class="mockup-screen">
+          <div class="mockup-header">
+            <div class="mock-dot red"></div>
+            <div class="mock-dot yellow"></div>
+            <div class="mock-dot green"></div>
+            <span>Petpooja POS — Fine Dine</span>
+          </div>
+          <div class="mockup-body">
+            <div class="mock-sidebar">
+              <div class="mock-menu-item active"><i class="fas fa-th-large"></i></div>
+              <div class="mock-menu-item"><i class="fas fa-chair"></i></div>
+              <div class="mock-menu-item"><i class="fas fa-utensils"></i></div>
+              <div class="mock-menu-item"><i class="fas fa-chart-bar"></i></div>
+              <div class="mock-menu-item"><i class="fas fa-box"></i></div>
+            </div>
+            <div class="mock-main">
+              <div class="mock-title">Table Overview</div>
+              <div class="mock-tables">
+                <div class="mock-table occupied">T1<span>Occ.</span></div>
+                <div class="mock-table free">T2<span>Free</span></div>
+                <div class="mock-table occupied">T3<span>Occ.</span></div>
+                <div class="mock-table free">T4<span>Free</span></div>
+                <div class="mock-table reserved">T5<span>Res.</span></div>
+                <div class="mock-table occupied">T6<span>Occ.</span></div>
+              </div>
+              <div class="mock-order-bar">
+                <div class="mock-order-item">
+                  <span>Paneer Tikka</span><span>₹280</span>
+                </div>
+                <div class="mock-order-item">
+                  <span>Dal Makhani</span><span>₹220</span>
+                </div>
+                <div class="mock-order-item">
+                  <span>Butter Naan ×3</span><span>₹90</span>
+                </div>
+                <div class="mock-order-total">
+                  <span>Total</span><span>₹590</span>
+                </div>
+                <button class="mock-btn">Print Bill & KOT</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="mockup-glow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTEGRATIONS STRIP -->
+  <section class="integrations-strip">
+    <p>Seamlessly integrates with</p>
+    <div class="integrations-logos">
+      <span class="integ-logo">🟠 Swiggy</span>
+      <span class="integ-logo">🔴 Zomato</span>
+      <span class="integ-logo">🟢 Dineout</span>
+      <span class="integ-logo">🔵 Razorpay</span>
+      <span class="integ-logo">🟡 Paytm</span>
+      <span class="integ-logo">🟣 PhonePe</span>
+      <span class="integ-logo">🔵 Google Pay</span>
+    </div>
+  </section>
+
+  <!-- FEATURES SECTION -->
+  <section class="features" id="features">
+    <div class="section-header">
+      <p class="section-tag">Why Petpooja?</p>
+      <h2 class="section-title">Everything a Fine Dine<br />Restaurant Needs</h2>
+      <p class="section-subtitle">From table management to staff analytics — all under one roof.</p>
+    </div>
+
+    <div class="features-grid">
+
+      <div class="feature-card" data-delay="0">
+        <div class="feature-icon" style="background: linear-gradient(135deg,#FF6B35,#F7931E);">
+          <i class="fas fa-chair"></i>
+        </div>
+        <h3>Smart Table Management</h3>
+        <p>Merge, move, split tables in seconds. Handle large groups, waitlists, and reservations with zero chaos. Get a real-time bird's-eye view of your floor.</p>
+        <a href="#" class="feature-link">Explore Feature <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="feature-card" data-delay="100">
+        <div class="feature-icon" style="background: linear-gradient(135deg,#6C63FF,#8B5CF6);">
+          <i class="fas fa-receipt"></i>
+        </div>
+        <h3>Lightning-Fast Billing & KOT</h3>
+        <p>Take orders, print KOT, and generate bills in just three clicks. Split bills, apply discounts, and accept all payment modes — UPI, cards, and cash.</p>
+        <a href="#" class="feature-link">Explore Feature <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="feature-card" data-delay="200">
+        <div class="feature-icon" style="background: linear-gradient(135deg,#10B981,#059669);">
+          <i class="fas fa-boxes"></i>
+        </div>
+        <h3>Inventory Management</h3>
+        <p>Auto-deduct inventory item-wise. Get low-stock alerts on your billing screen. Track raw material costs and minimize wastage with smart reports.</p>
+        <a href="#" class="feature-link">Explore Feature <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="feature-card" data-delay="300">
+        <div class="feature-icon" style="background: linear-gradient(135deg,#F43F5E,#E11D48);">
+          <i class="fas fa-chart-line"></i>
+        </div>
+        <h3>80+ Business Reports</h3>
+        <p>Day-end sales, staff performance, online orders, GST reports, and 80+ more — all automated. No expert needed. Access from anywhere, anytime.</p>
+        <a href="#" class="feature-link">Explore Feature <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="feature-card" data-delay="400">
+        <div class="feature-icon" style="background: linear-gradient(135deg,#F59E0B,#D97706);">
+          <i class="fas fa-mobile-alt"></i>
+        </div>
+        <h3>Captain's Order App</h3>
+        <p>Let your staff take orders right at the table with our Android app. Smart food recommendations, instant KOT, and table-side payments — all in their hands.</p>
+        <a href="#" class="feature-link">Explore Feature <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="feature-card" data-delay="500">
+        <div class="feature-icon" style="background: linear-gradient(135deg,#3B82F6,#1D4ED8);">
+          <i class="fas fa-globe"></i>
+        </div>
+        <h3>Online Order Integration</h3>
+        <p>Accept Swiggy, Zomato, and 150+ aggregator orders from one screen. Toggle items on/off basis stock, manage online menus, and track commissions.</p>
+        <a href="#" class="feature-link">Explore Feature <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works">
+    <div class="section-header">
+      <p class="section-tag">Simple Setup</p>
+      <h2 class="section-title">Up & Running in<br />Less Than a Day</h2>
+    </div>
+    <div class="steps-container">
+      <div class="step" data-delay="0">
+        <div class="step-number">01</div>
+        <div class="step-content">
+          <h3>Sign Up & Configure</h3>
+          <p>Create your account and configure your restaurant's menu, tables, staff roles, and tax settings with our easy onboarding wizard.</p>
+        </div>
+      </div>
+      <div class="step-arrow"><i class="fas fa-chevron-right"></i></div>
+      <div class="step" data-delay="150">
+        <div class="step-number">02</div>
+        <div class="step-content">
+          <h3>Train Your Staff</h3>
+          <p>Our support team provides on-site training in your local language. The interface is so intuitive, your staff picks it up in hours.</p>
+        </div>
+      </div>
+      <div class="step-arrow"><i class="fas fa-chevron-right"></i></div>
+      <div class="step" data-delay="300">
+        <div class="step-number">03</div>
+        <div class="step-content">
+          <h3>Go Live & Grow</h3>
+          <p>Start billing, accepting online orders, managing inventory, and growing your restaurant — all from a single, unified screen.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-header">
+      <p class="section-tag">Loved by 1,00,000+ Outlets</p>
+      <h2 class="section-title">What Restaurant Owners Say</h2>
+    </div>
+    <div class="testimonials-grid">
+
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"The decision to switch to Petpooja has been one of the most impactful ones I've made. We have 100+ outlets pan India and Petpooja has almost everything under the sun. The support team is super responsive."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background:#FF6B35;">A</div>
+          <div>
+            <strong>Suresh M.</strong>
+            <span>Apsara Ice Creams, 100+ Outlets</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card featured">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Petpooja has made life easier. We don't have to focus on everyday tasks like handling Zomato & Swiggy orders or managing inventory. The POS is easy-to-use and I get time to focus on growing the brand."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background:#6C63FF;">R</div>
+          <div>
+            <strong>Rahul K.</strong>
+            <span>Fine Dine Restaurant, Bangalore</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"At Idlinama, we experimented a lot with upselling, combos, and add-ons — all of this increased our ticket size. None of this would have been possible without Petpooja's simple-to-use backend. I'm a forever fan!"</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background:#10B981;">V</div>
+          <div>
+            <strong>Vijay R.</strong>
+            <span>Idlinama, Multi-chain</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- STATS BANNER -->
+  <section class="stats-banner">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <div class="stat-num" data-target="100000">0</div>
+        <div class="stat-label">Outlets Served</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-target="200">0</div>
+        <div class="stat-label">Integrations</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-target="80">0</div>
+        <div class="stat-label">Business Reports</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-target="15">0</div>
+        <div class="stat-label">Indian Languages</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="cta-section">
+    <div class="cta-content">
+      <h2>Ready to Transform Your<br /><span class="gradient-text">Fine Dine Restaurant?</span></h2>
+      <p>Join 1,00,000+ restaurant owners who trust Petpooja for seamless, smart restaurant management.</p>
+      <div class="cta-buttons">
+        <a href="#" class="btn-primary large">Get Free Demo</a>
+        <a href="#" class="btn-outline large">Talk to Sales</a>
+      </div>
+    </div>
+    <div class="cta-bg-shape"></div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="logo">
+          <span class="logo-pet">pet</span><span class="logo-pooja">pooja</span>
+        </div>
+        <p>India's most trusted restaurant POS. Powering 1,00,000+ outlets nationwide.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Products</h4>
+          <a href="#">Fine Dine POS</a>
+          <a href="#">Quick Service POS</a>
+          <a href="#">Cloud Kitchen POS</a>
+          <a href="#">Bakery POS</a>
+          <a href="#">Food Court POS</a>
+        </div>
+        <div class="footer-col">
+          <h4>Features</h4>
+          <a href="#">Table Management</a>
+          <a href="#">Billing & KOT</a>
+          <a href="#">Inventory</a>
+          <a href="#">Reports & Analytics</a>
+          <a href="#">CRM & Loyalty</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#">About Us</a>
+          <a href="#">Careers</a>
+          <a href="#">Partners</a>
+          <a href="#">Blog</a>
+          <a href="#">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <a href="#">Help Center</a>
+          <a href="#">Pricing</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Petpooja. All rights reserved. Made with ❤️ in India.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
